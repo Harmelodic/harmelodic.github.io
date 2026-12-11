@@ -40,3 +40,7 @@ Important things:
 - John
   Cutler's ["Do this ... Not This ... or this will happen" diagram](https://bsky.app/profile/johncutle.fish/post/3lwvuizazvs25).
 - John Cutler's ["Should vs Can" diagram](https://bsky.app/profile/johncutle.fish/post/3lx4ynk6pck2n).
+- John
+  Cutler's ["12 Signs You're Working in a Feature Factory"](https://cutle.fish/blog/12-signs-youre-working-in-a-feature-factory).
+- John
+  Cutler's ["12 Signs You're Working in a Feature Factory - 3 years later"](https://www.amplitude.com/blog/12-signs-youre-working-in-a-feature-factory-3-years-later)
